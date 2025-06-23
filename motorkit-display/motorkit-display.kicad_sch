@@ -3385,6 +3385,12 @@
 		(uuid "114053b4-54fb-47ba-8d90-f61658b9be2c")
 	)
 	(junction
+		(at 186.69 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1359bad6-690c-477f-85f1-04c7d347ec05")
+	)
+	(junction
 		(at 118.11 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3403,12 +3409,6 @@
 		(uuid "1dfb5560-8478-4345-8220-344b7bb18672")
 	)
 	(junction
-		(at 228.6 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2774322f-6b6f-41d5-b557-620be96e61b5")
-	)
-	(junction
 		(at 146.05 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3419,6 +3419,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2dac66f9-9013-4d1d-9b2c-5b56053199c4")
+	)
+	(junction
+		(at 190.5 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38016e75-65dd-4dc4-a22f-499edf847f13")
 	)
 	(junction
 		(at 55.88 96.52)
@@ -3451,12 +3457,6 @@
 		(uuid "49e056b8-3349-4d49-bfc2-93f873831bdf")
 	)
 	(junction
-		(at 228.6 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4e5b5753-4d99-4e4e-b60d-3605ad5da810")
-	)
-	(junction
 		(at 182.88 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3479,6 +3479,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5fae41af-69fd-47a9-9a86-53e87f9b8213")
+	)
+	(junction
+		(at 181.61 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67be3b9a-9942-43cd-b30a-79976af52041")
 	)
 	(junction
 		(at 193.04 34.29)
@@ -3571,16 +3577,10 @@
 		(uuid "efb3642b-fbb2-4503-8d04-e4d7b508563b")
 	)
 	(junction
-		(at 228.6 146.05)
+		(at 186.69 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "efbdf050-c2c3-45f5-984e-d896280ddaee")
-	)
-	(junction
-		(at 228.6 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f657a8bc-56b7-4dce-9f31-28a4971cc755")
+		(uuid "fb2fe6c4-03ea-43b8-9ad8-1e91b616cbb7")
 	)
 	(junction
 		(at 193.04 26.67)
@@ -3620,16 +3620,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 114.3) (xy 228.6 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06231fa4-811d-44a4-9f05-96ecc6213455")
-	)
-	(wire
-		(pts
 			(xy 229.87 82.55) (xy 229.87 78.74)
 		)
 		(stroke
@@ -3647,16 +3637,6 @@
 			(type default)
 		)
 		(uuid "08244be1-093c-4c9b-9556-de77a2a90696")
-	)
-	(wire
-		(pts
-			(xy 194.31 100.33) (xy 194.31 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a77bc7c-bca2-443f-9a1e-d84a98c31a73")
 	)
 	(wire
 		(pts
@@ -3727,16 +3707,6 @@
 			(type default)
 		)
 		(uuid "1759574a-607b-41ee-b85c-321103a05c11")
-	)
-	(wire
-		(pts
-			(xy 194.31 132.08) (xy 228.6 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dd4b65e-931e-48ed-8bfb-7ef911d6b216")
 	)
 	(wire
 		(pts
@@ -4020,13 +3990,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 100.33) (xy 228.6 104.14)
+			(xy 194.31 142.24) (xy 181.61 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "52b2398b-d8bf-419a-bf90-6b1261eb48ff")
+		(uuid "5590613e-8ad4-4557-a202-dff9f56135ef")
 	)
 	(wire
 		(pts
@@ -4047,16 +4017,6 @@
 			(type default)
 		)
 		(uuid "55df8ea1-897e-4e1c-80d5-eca08a1868bb")
-	)
-	(wire
-		(pts
-			(xy 194.31 118.11) (xy 228.6 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56a8a1db-6ff5-45a5-904a-1a3ea36d22d9")
 	)
 	(wire
 		(pts
@@ -4107,6 +4067,16 @@
 			(type default)
 		)
 		(uuid "5ad6ed45-ea0c-4499-89a6-dd54eaa0c12d")
+	)
+	(wire
+		(pts
+			(xy 186.69 128.27) (xy 186.69 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ca41cea-1e43-45ec-93e9-17050d1f81cf")
 	)
 	(wire
 		(pts
@@ -4200,6 +4170,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 100.33) (xy 194.31 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69a6be42-43d1-4e01-958c-fcfa43a6b536")
+	)
+	(wire
+		(pts
 			(xy 224.79 142.24) (xy 228.6 142.24)
 		)
 		(stroke
@@ -4280,6 +4260,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 142.24) (xy 181.61 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7de4585a-4690-44e4-bc57-75cda2f8e81f")
+	)
+	(wire
+		(pts
 			(xy 113.03 41.91) (xy 118.11 41.91)
 		)
 		(stroke
@@ -4307,16 +4297,6 @@
 			(type default)
 		)
 		(uuid "84f0c1e1-8584-4162-9ad4-746e3e683e8f")
-	)
-	(wire
-		(pts
-			(xy 194.31 104.14) (xy 228.6 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "858a52b3-fad2-4ad6-a280-ba7823fad4ac")
 	)
 	(wire
 		(pts
@@ -4480,16 +4460,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 132.08) (xy 228.6 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "976b8313-a0e4-4652-b59a-45218a720a3a")
-	)
-	(wire
-		(pts
 			(xy 57.15 96.52) (xy 55.88 96.52)
 		)
 		(stroke
@@ -4517,16 +4487,6 @@
 			(type default)
 		)
 		(uuid "9e6e31a0-7cc5-4b24-88a4-956a02d5ee57")
-	)
-	(wire
-		(pts
-			(xy 194.31 146.05) (xy 228.6 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fb243b1-142f-443c-b486-c1eddacabc74")
 	)
 	(wire
 		(pts
@@ -4560,13 +4520,23 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 148.59) (xy 228.6 146.05)
+			(xy 228.6 142.24) (xy 228.6 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a81e9f84-21c6-4add-98d6-eaff4d14b766")
+	)
+	(wire
+		(pts
+			(xy 194.31 114.3) (xy 190.5 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a88fbd9b-908c-41f3-bec5-d700bf388586")
 	)
 	(wire
 		(pts
@@ -4720,7 +4690,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 118.11) (xy 228.6 125.73)
+			(xy 228.6 114.3) (xy 228.6 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4747,16 +4717,6 @@
 			(type default)
 		)
 		(uuid "bf664bda-f7f6-40bc-b510-346cc8d4cfd4")
-	)
-	(wire
-		(pts
-			(xy 194.31 142.24) (xy 194.31 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfc3314b-c213-457e-a592-b83e09f9edc1")
 	)
 	(wire
 		(pts
@@ -4840,23 +4800,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 104.14) (xy 186.69 97.79)
+			(xy 186.69 104.14) (xy 186.69 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c9f720f6-6e99-497a-a9c8-d4d7f8adbdf5")
-	)
-	(wire
-		(pts
-			(xy 228.6 142.24) (xy 228.6 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caf0e142-f254-4f09-b1d6-121351761fc7")
 	)
 	(wire
 		(pts
@@ -4900,7 +4850,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 104.14) (xy 228.6 111.76)
+			(xy 228.6 100.33) (xy 228.6 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4950,6 +4900,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 114.3) (xy 190.5 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e48126dd-5bc2-4fcf-94ee-8fe145127aba")
+	)
+	(wire
+		(pts
 			(xy 224.79 125.73) (xy 228.6 125.73)
 		)
 		(stroke
@@ -4970,7 +4930,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 128.27) (xy 228.6 132.08)
+			(xy 228.6 128.27) (xy 228.6 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5030,23 +4990,23 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 114.3) (xy 194.31 118.11)
+			(xy 194.31 128.27) (xy 186.69 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3a41df2-6ec1-4463-8fb5-6c829bcd3894")
+		(uuid "f3296b73-1f29-443f-8edc-1a54408a2ccb")
 	)
 	(wire
 		(pts
-			(xy 194.31 128.27) (xy 194.31 132.08)
+			(xy 186.69 100.33) (xy 186.69 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4d93a6b-5f52-455c-902c-337391cccfee")
+		(uuid "f63801de-d497-424b-b10e-303c5ea08d8f")
 	)
 	(wire
 		(pts
@@ -5128,7 +5088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "123b0a58-3d46-42b8-b0f1-7d550e12007c")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR015"
 			(at 69.85 127 0)
 			(effects
 				(font
@@ -5178,7 +5138,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR03")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -5193,7 +5153,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1484f30e-f7b7-4815-aa1c-8f8b29d856f8")
-		(property "Reference" "C?"
+		(property "Reference" "C4"
 			(at 195.326 29.21 0)
 			(effects
 				(font
@@ -5247,7 +5207,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C?")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -5263,7 +5223,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "148eb6bb-b5b0-4440-adcc-9b4f0107d67d")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR01"
 			(at 143.51 34.29 0)
 			(effects
 				(font
@@ -5313,7 +5273,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR011")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -5329,7 +5289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f04a463-10ab-47e2-982e-0df223a47236")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 128.27 39.37 90)
 			(effects
 				(font
@@ -5381,7 +5341,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -5397,7 +5357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "240b9951-4a15-44dc-86f7-3792101e2298")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR014"
 			(at 92.71 116.84 0)
 			(effects
 				(font
@@ -5447,7 +5407,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR01")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5463,7 +5423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "283fb08f-894b-4fb5-95ac-bc921ba23926")
-		(property "Reference" "C2"
+		(property "Reference" "C13"
 			(at 74.93 110.49 90)
 			(effects
 				(font
@@ -5479,7 +5439,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.74 117.1448 0)
 			(effects
 				(font
@@ -5515,7 +5475,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C2")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5531,7 +5491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "359f308c-05be-4297-986f-15792d9bcf71")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR019"
 			(at 228.6 154.94 0)
 			(effects
 				(font
@@ -5581,7 +5541,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR08")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -5596,7 +5556,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "37387669-39a7-409b-b085-ea383966f7eb")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 185.166 29.464 0)
 			(effects
 				(font
@@ -5650,7 +5610,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5682,7 +5642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMR731NGLFS"
+		(property "Footprint" "locallib:KMR731NGLFS"
 			(at 198.12 192.71 0)
 			(effects
 				(font
@@ -5808,7 +5768,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMR731NGLFS"
+		(property "Footprint" "locallib:KMR731NGLFS"
 			(at 198.12 234.62 0)
 			(effects
 				(font
@@ -5918,7 +5878,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3c9a4a9d-3ea7-4fa1-927a-8a0e8981ae88")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 45.72 82.5499 0)
 			(effects
 				(font
@@ -5993,7 +5953,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -6009,7 +5969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a62d29e-1bb4-4c67-8da6-cbe218956ec0")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 88.265 121.92 0)
 			(effects
 				(font
@@ -6025,7 +5985,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 87.63 129.54 0)
 			(effects
 				(font
@@ -6067,7 +6027,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6083,7 +6043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b5e8fd0-ee1c-40b4-a88a-e3d311bf5009")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR018"
 			(at 138.43 148.59 0)
 			(effects
 				(font
@@ -6133,7 +6093,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR04")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6149,7 +6109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bb868d3-de75-4cdb-92df-15449bfcd16e")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 64.77 73.66 0)
 			(effects
 				(font
@@ -6199,7 +6159,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR07")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6215,7 +6175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cadfc19-f5ca-4383-8761-8b7d7264b9eb")
-		(property "Reference" "C?"
+		(property "Reference" "C9"
 			(at 158.75 40.6399 0)
 			(effects
 				(font
@@ -6269,7 +6229,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C?")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -6301,7 +6261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMR731NGLFS"
+		(property "Footprint" "locallib:KMR731NGLFS"
 			(at 198.12 206.68 0)
 			(effects
 				(font
@@ -6411,7 +6371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "516ea3c1-31ca-4b87-9b4d-014d35d30d51")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR013"
 			(at 80.01 116.84 0)
 			(effects
 				(font
@@ -6461,7 +6421,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR02")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6476,7 +6436,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "56411086-a48b-4f7b-8861-90f8ef0d5f40")
-		(property "Reference" "C4"
+		(property "Reference" "C1"
 			(at 164.592 29.464 0)
 			(effects
 				(font
@@ -6530,7 +6490,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -6562,7 +6522,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 99.06 119.888 90)
 			(effects
 				(font
@@ -6613,7 +6573,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "66a951b2-987f-46b1-a411-526931c520f3")
-		(property "Reference" "C5"
+		(property "Reference" "C2"
 			(at 175.006 29.21 0)
 			(effects
 				(font
@@ -6667,7 +6627,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C5")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -6683,7 +6643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "690c38f5-f63f-4aa8-85e6-90ee84226f3c")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR012"
 			(at 55.88 105.41 0)
 			(effects
 				(font
@@ -6733,7 +6693,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR05")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -6748,7 +6708,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "714a5a3e-c297-4c29-a6dc-026c491bb64c")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR017"
 			(at 93.98 143.51 0)
 			(effects
 				(font
@@ -6798,7 +6758,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR010")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6883,7 +6843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77eb2784-97eb-4c1e-8e41-0f204ff2b087")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 57.15 55.88 0)
 			(effects
 				(font
@@ -6933,7 +6893,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -6949,7 +6909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77eff4e2-a1f9-4dd2-bb66-46b9533d6e57")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR03"
 			(at 113.03 49.53 0)
 			(effects
 				(font
@@ -6999,7 +6959,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR?")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7014,7 +6974,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "80d55101-3a29-49a3-930a-10e5615b999f")
-		(property "Reference" "C?"
+		(property "Reference" "C5"
 			(at 205.232 29.21 0)
 			(effects
 				(font
@@ -7068,7 +7028,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C?")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7083,7 +7043,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "889d7b2d-6d06-46f4-8cc2-d937f86b3056")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 225.552 45.72 0)
 			(effects
 				(font
@@ -7099,7 +7059,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "locallib:10P flexcable"
 			(at 226.06 60.96 0)
 			(effects
 				(font
@@ -7159,7 +7119,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "J3")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -7244,7 +7204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e91aa50-bdaa-4bc7-88c5-435af5b3c591")
-		(property "Reference" "C3"
+		(property "Reference" "C11"
 			(at 68.58 62.2299 0)
 			(effects
 				(font
@@ -7262,7 +7222,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 63.8048 59.69 0)
 			(effects
 				(font
@@ -7298,7 +7258,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C3")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -7314,7 +7274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac93bd70-a371-4c40-97df-2093e486f8d8")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR011"
 			(at 229.87 96.52 0)
 			(effects
 				(font
@@ -7364,7 +7324,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR017")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7380,7 +7340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b22484d3-9d47-40c3-93f6-bde08861e126")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR010"
 			(at 229.87 82.55 0)
 			(effects
 				(font
@@ -7430,7 +7390,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR016")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7446,7 +7406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8139d1d-55c4-434d-a861-e56b034822fd")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 140.5733 140.97 0)
 			(effects
 				(font
@@ -7665,7 +7625,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -7697,7 +7657,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMR731NGLFS"
+		(property "Footprint" "locallib:KMR731NGLFS"
 			(at 198.12 220.65 0)
 			(effects
 				(font
@@ -7807,7 +7767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8c8a706-22d8-45f9-9f8c-c52cee3e1eec")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR09"
 			(at 215.9 81.28 0)
 			(effects
 				(font
@@ -7857,7 +7817,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR014")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7873,7 +7833,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca7ee6c1-8b43-4f79-803c-4fa7c7d194b3")
-		(property "Reference" "C1"
+		(property "Reference" "C12"
 			(at 74.93 92.71 90)
 			(effects
 				(font
@@ -7889,7 +7849,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.74 99.3648 0)
 			(effects
 				(font
@@ -7925,7 +7885,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C1")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -7941,7 +7901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "caa204e5-4327-4517-9369-1a6fa7e3fbf1")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR04"
 			(at 154.94 52.07 0)
 			(effects
 				(font
@@ -7991,7 +7951,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR013")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -8007,7 +7967,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cd5db532-8ae2-4df9-a9c6-8feef2e316a3")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 239.395 77.47 0)
 			(effects
 				(font
@@ -8023,7 +7983,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 240.03 85.09 0)
 			(effects
 				(font
@@ -8062,7 +8022,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8078,7 +8038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df716a5c-e183-48ca-89dd-c02a96a226df")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR05"
 			(at 124.46 53.34 0)
 			(effects
 				(font
@@ -8128,7 +8088,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR?")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8160,7 +8120,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "locallib:ABM8272T3"
 			(at 86.36 107.95 0)
 			(effects
 				(font
@@ -8218,7 +8178,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea046fc3-47be-4a24-a090-ef68cf5935eb")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR06"
 			(at 218.44 50.8 0)
 			(effects
 				(font
@@ -8268,7 +8228,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR015")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8283,7 +8243,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eb9e67cf-23fc-40db-98d4-4bd027e59662")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR016"
 			(at 93.98 128.27 0)
 			(effects
 				(font
@@ -8333,7 +8293,7 @@
 		(instances
 			(project ""
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR09")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -8349,7 +8309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f59253f2-5f0e-44f7-bc29-d12529b6ed56")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR02"
 			(at 187.96 43.18 0)
 			(effects
 				(font
@@ -8399,7 +8359,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "#PWR012")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8414,7 +8374,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f5a964a3-c2c4-4f97-a5a8-41c44b763762")
-		(property "Reference" "C?"
+		(property "Reference" "C6"
 			(at 215.392 29.21 0)
 			(effects
 				(font
@@ -8468,7 +8428,7 @@
 		(instances
 			(project "motorkit-display"
 				(path "/02248574-fa43-484c-9ab4-2fc7fb98812c"
-					(reference "C?")
+					(reference "C6")
 					(unit 1)
 				)
 			)
