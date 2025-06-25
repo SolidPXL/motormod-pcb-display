@@ -31,3 +31,9 @@ fp-info-cache
 *.xml
 *.csv
 
+*.step
+
+*.zip
+
+**/gerber
+
