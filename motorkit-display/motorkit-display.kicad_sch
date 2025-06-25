@@ -1672,8 +1672,8 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+			(property "Reference" "Q1"
+				(at -1.016 -4.318 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1682,15 +1682,16 @@
 				)
 			)
 			(property "Value" "Q_PMOS_Depletion"
-				(at 5.08 0 0)
+				(at -6.858 -5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left)
+					(hide yes)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
 				(at 5.08 2.54 0)
 				(effects
 					(font
@@ -1880,7 +1881,7 @@
 							)
 						)
 					)
-					(number "G"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1898,7 +1899,7 @@
 							)
 						)
 					)
-					(number "D"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1916,7 +1917,7 @@
 							)
 						)
 					)
-					(number "S"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6684,7 +6685,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 211.582 77.47 90)
 			(effects
 				(font
@@ -9927,7 +9928,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
 			(at 224.79 73.66 0)
 			(effects
 				(font
@@ -9954,13 +9955,13 @@
 				(hide yes)
 			)
 		)
-		(pin "S"
+		(pin "1"
 			(uuid "0c1f5d84-307a-4ffd-8cab-87197d6c35a3")
 		)
-		(pin "D"
+		(pin "2"
 			(uuid "9c5df09d-bb55-444e-937b-3edcf6649f8f")
 		)
-		(pin "G"
+		(pin "3"
 			(uuid "cf476d07-f002-4788-93f1-6eeb84fe86a4")
 		)
 		(instances
